@@ -74,6 +74,44 @@ The experiment will be considered successful if D7 Retention improves without ne
 
 ## 3. Data Generation & Preparation
 
+### Data Generation
+
+Synthetic data was generated using Python to simulate user behavior in Habitly and evaluate the impact of personalized daily reminders on retention.
+
+The dataset contains **6,000 new users** who meet the following eligibility criteria:
+
+- Registered between **September 1 and September 14, 2026**.
+- Created at least one habit within 24 hours of signup.
+- Had push notifications enabled at the time of randomization.
+
+Users were randomly assigned to two groups with an equal split:
+
+- **Control Group (3,000 users):** Receives standard daily reminders.
+- **Treatment Group (3,000 users):** Receives personalized daily reminders.
+
+### Experiment Duration
+
+Each user is observed individually for 30 days, starting from their first habit completion (Day 0).
+
+Daily reminders are sent from Day 1 through Day 30, unless the user disables notifications or uninstalls the app.
+
+Each user has **31 daily activity records**, covering Day 0 through Day 30 inclusive. The observation period after Day 0 is 30 days.
+
+Since users can create their first habit within 24 hours of signup, the final Day 0 may fall after September 14, depending on when the user completes their first habit.
+
+### Dataset Structure
+
+Three datasets were generated:
+
+| Dataset | Records | Description |
+|:---|---:|:---|
+| `users.csv` | 6,000 | User profiles, signup dates, first habit creation, experiment groups and user attributes. |
+| `daily_activity.csv` | 186,000 | Daily user activity from Day 0 to Day 30, including app opens, habit completions and progress views. |
+| `user_events.csv` | 170,894 | Event log containing reminder deliveries, notification interactions, notification opt-outs and app uninstalls. |
+
+The datasets will be used for behavioral analysis, cohort analysis, retention measurement and A/B test evaluation.
+
+
 
 ## 4. Exploratory Data Analysis
 
