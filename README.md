@@ -1,7 +1,7 @@
 # Product Growth Case Study: Retention, Engagement &amp; A/B Testing
 
 
-## Business Context
+## 1. Business Context
 
 Our product, Habitly, is a mobile app that helps people build and stick to daily habits. Users can create their own habits, track their progress, and see how consistently they follow their routines. The app is designed for students and young professionals interested in personal development and building healthier everyday routines.
 
